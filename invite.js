@@ -175,11 +175,12 @@ function paint() {
   firstMark.style.setProperty('--draw',arrival);
   firstMark.style.opacity = arrival;
   reveal(day,phase(arrival,.4,.6));
-  reveal(month,phase(step,.04,.26));
-  secondMark.style.opacity = phase(step,.26,.1);
-  reveal(year,phase(step,.36,.24));
-  secondMark.style.setProperty('--draw',phase(step,.59,.16));
-  reveal($('.time'),phase(step,.72,.2));
+  reveal(month,phase(step,0,.24));
+  secondMark.style.opacity = phase(step,.2,.1);
+  reveal(year,phase(step,.25,.23));
+  secondMark.style.setProperty('--draw',phase(step,.44,.15));
+  reveal($('.time'),phase(step,.52,.18));
+  reveal($('.family'),phase(step,.64,.2));
 
   const bounds = venueSection.getBoundingClientRect();
   if (bounds.top < innerHeight*1.4 && bounds.bottom > 0) {
