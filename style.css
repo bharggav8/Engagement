@@ -90,16 +90,20 @@ progress::-moz-progress-bar{background:#a15f1d}
 /* A single pinned date line, assembled from left to right. */
 .date{height:calc(100dvh + 185svh);background:linear-gradient(#fff3d9,#fffbef 35%,#fff5e6)}
 .dateScene,.mapScene{position:sticky;top:0}
-.dateScene h2{position:absolute;bottom:73%;font-size:min(9vw,11svh)}
-.thread{position:relative;display:flex;align-items:center;justify-content:center;gap:.42em;font-size:min(12vw,13svh);line-height:1.15;white-space:nowrap}
+.dateScene{height:auto;min-height:100dvh;padding:2svh 4vw}
+.dateScene h2{font-size:min(10vw,7.5svh);text-wrap:balance}
+.date-subtitle{color:#7d401c;font-size:min(8.5vw,5.4svh)}
+.thread{position:relative;display:flex;align-items:center;justify-content:center;gap:.42em;font-size:min(12vw,13svh);line-height:1.15;white-space:nowrap;margin:11svh 0 7svh}
 .thread i{position:relative;width:.17em;height:.17em;flex:none}
 .thread i:before{content:"";position:absolute;inset:0;transform:rotate(45deg);background:#ad7425;box-shadow:0 0 0 4px #fffbee,0 0 0 5px #dab47d88;z-index:1}
 .thread i:after{content:"";position:absolute;left:50%;width:2px;height:16svh;bottom:50%;background:linear-gradient(transparent,#aa6218);transform:translateX(-50%) scaleY(var(--draw,0));transform-origin:top}
 .thread i:last-of-type:after{bottom:auto;top:50%;height:10svh;background:linear-gradient(#aa6218,transparent)}
 .moment,.time{opacity:0}
 sup{font-size:.48em;line-height:0}
-.time{position:absolute;top:64%;width:92%}
+.time{width:100%}
 .time p,.end p{text-wrap:balance}
+.time p{max-width:30em;margin:2svh auto 0;font-size:clamp(1.25rem,min(6.6vw,3.7svh),2.75rem)}
+.time p span{display:block;color:var(--wine);font-size:1.15em;margin-bottom:.5svh}
 .time h3{font-weight:400;font-size:min(9vw,5.6svh);line-height:1.15;margin:1.6svh 0 .5svh}
 time{display:block;font-size:min(8vw,8svh);line-height:1.1}
 
@@ -130,10 +134,10 @@ time{display:block;font-size:min(8vw,8svh);line-height:1.1}
   .open span{margin-top:2.1svh}
   .and{font-size:.72em;margin:.42em auto .6em}
   .names h2{font-size:min(10.2vw,8.5svh)}
-  h2,.dateScene h2{font-size:min(14vw,9svh)}
+  h2{font-size:min(14vw,9svh)}
   .welcome{top:19%;width:90%}
   .welcome h2{font-size:min(12vw,6.5svh)}
-  .welcome p,.time p,.mapScene p{font-size:min(6.9vw,3.9svh)}
+  .welcome p,.mapScene p{font-size:min(6.9vw,3.9svh)}
   .pair{width:min(43dvh,80vw);bottom:16%}
   .cue{margin-top:4svh}
   time{font-size:min(12vw,8svh)}
@@ -155,10 +159,12 @@ time{display:block;font-size:min(8vw,8svh);line-height:1.1}
   .cue{margin-top:1svh}
   .names h2{font-size:8.5svh}
   .time h3{font-size:6.2svh;margin-top:.6svh}
-  .time p{font-size:5.5svh}
+  .thread{margin:9svh 0 5svh}
+  .time p{max-width:none;font-size:max(1.125rem,4.5svh)}
   .frame{height:39svh;margin:2svh 0}
 }
 @media(prefers-reduced-motion:reduce){
   *{animation:none!important;transition:none!important}
-  .date,.venue{height:100dvh}
+  .date{height:auto}
+  .venue{height:100dvh}
 }
