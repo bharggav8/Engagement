@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#fff1d5">
+<title>Engagement Invitation</title>
+<meta name="description" content="Join us for our engagement on Sunday, February 21st, 2027 at 10:00 AM at Nirmala Devi A/C Function Hall, Pedamiram.">
+<link rel="stylesheet" href="leaflet.css">
+<link rel="stylesheet" href="style.css">
+<script defer src="leaflet.js"></script>
+<script defer src="invite.js"></script>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<defs>
+<linearGradient id="gold" x2=".8" y2="1"><stop stop-color="#955009"/><stop offset=".45" stop-color="#e8ac35"/><stop offset="1" stop-color="#8b430b"/></linearGradient>
+<symbol id="rings" viewBox="0 0 110 80">
+<g stroke="url(#gold)" stroke-width="3.7" fill="none">
+<circle cx="40" cy="46" r="24"/><circle cx="70" cy="46" r="24"/>
+<path d="M36 22 23 15l3-9 14-3 7 7Z" stroke-width="2"/><path d="m23 15 24-5M26 6l10 16 4-19" stroke-width="1.4"/>
+</g>
+<path fill="#a6601b" d="m74 1 2 8 7 2-7 2-2 8-2-8-7-2 7-2zm16 11 1.5 5 5 1.5-5 1.5-1.5 5-1.5-5-5-1.5 5-1.5z"/>
+</symbol></defs></svg>
+<header class="cover garden">
+<div class="letter">
+<svg class="rings" aria-hidden="true"><use href="#rings"/></svg>
+<div class="label">You’re invited to</div>
+<h1>Our Engagement</h1>
+<button class="open" aria-label="Click Here to open your invitation">
+<img src="gift.png" alt="" fetchpriority="high">
+<span>Click Here</span>
+</button>
+</div>
+<div class="bloom" aria-hidden="true"></div>
+</header>
+<div class="loading garden" hidden>
+<svg class="rings" aria-hidden="true"><use href="#rings"/></svg>
+<div class="label">Loading…</div>
+<div class="percent" aria-hidden="true">0%</div>
+<progress aria-label="Opening invitation" value="0" max="100"></progress>
+</div>
+<main hidden tabindex="-1">
+<section class="names garden" tabindex="-1" aria-labelledby="couple-names">
+<div class="label">Celebrating the engagement of</div>
+<h2 id="couple-names">Bhargav Galla<span class="and">&amp;</span>Venkata Satya Nandyala</h2>
+<button class="cue" type="button">Scroll to celebrate <i aria-hidden="true"></i></button>
+</section>
+<section class="scene garden" tabindex="-1" aria-labelledby="welcome-heading">
+<canvas class="celebration" aria-hidden="true"></canvas>
+<div class="welcome">
+<h2 id="welcome-heading">A Warm Welcome</h2>
+<p>With our families by our side, we invite you<br>to bless us as we exchange rings.</p>
+</div>
+<div class="pair" role="img" aria-label="Bhargav and Venkata Satya meet to exchange rings">
+<img src="couple.png" class="man" alt=""><img src="couple.png" class="woman" alt="">
+<div class="band"></div><div class="glint">✦</div>
+</div>
+</section>
+<section class="date" tabindex="-1" aria-labelledby="date-heading">
+<div class="dateScene">
+<h2 id="date-heading">Save the Date</h2>
+<div class="thread" aria-label="21st February 2027">
+<span class="moment">21<sup>st</sup></span>
+<i aria-hidden="true"></i>
+<span class="moment">February</span>
+<i aria-hidden="true"></i>
+<span class="moment">2027</span>
+</div>
+<div class="time">
+<div class="label">Sunday</div>
+<h3>Engagement Ceremony</h3>
+<time datetime="2027-02-21T10:00:00+05:30">10:00 AM</time>
+<p>Please join us for lunch after the ceremony.</p>
+</div>
+</div>
+</section>
+<section class="venue"><div class="mapScene">
+<h2>The Venue</h2>
+<p><a href="https://share.google/vjYWCyq66AFeCUwIA" target="_blank" rel="noopener">Nirmala Devi A/C Function Hall</a><br>Pedamiram, Andhra Pradesh 534204</p>
+<div class="frame">
+<div id="map"></div>
+<a class="pin" aria-label="Open Nirmala Devi A/C Function Hall in Google Maps" target="_blank" rel="noopener"><svg viewBox="0 0 48 62"><path fill="#902044" stroke="#fff" stroke-width="2" d="M24 60C20 53 2 37 2 24a22 22 0 0 1 44 0c0 13-18 29-22 36Z"/><path fill="#fff4db" d="M24 35 14 25c-6-8 5-16 10-8 5-8 16 0 10 8Z"/></svg></a>
+</div>
+<a class="maps" target="_blank" rel="noopener">Open in Google Maps</a>
+</div></section>
+<section class="end garden">
+<svg class="rings" aria-hidden="true"><use href="#rings"/></svg>
+<h2>Counting down</h2>
+<div class="counter" role="timer">
+<div><b>00</b>Days</div><div><b>00</b>Hours</div><div><b>00</b>Minutes</div><div><b>00</b>Seconds</div>
+</div>
+<p>This day means so much to us. <span>Having you there would make it even more special.</span></p>
+<button class="replay">View invitation again</button>
+</section>
+</main>
+</body></html>
