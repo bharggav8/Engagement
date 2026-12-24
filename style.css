@@ -21,7 +21,7 @@ main,section[tabindex="-1"]{outline:none}
 }
 .garden,.mapScene,.dateScene{height:100vh;height:100dvh;position:relative;overflow:hidden}
 .garden,.mapScene,.dateScene,.letter,.open{display:flex;align-items:center;justify-content:center;flex-direction:column}
-.letter,.end,.loading,.names{padding-bottom:12dvh}
+.letter,.loading,.names{padding-bottom:12dvh}
 .letter,.mapScene,.end,.names{padding-inline:max(3vw,env(safe-area-inset-left),env(safe-area-inset-right));width:100%}
 .rings{width:min(8vw,11svh);aspect-ratio:110/80;margin-bottom:1.4svh}
 .label,.cue,.counter{font-size:clamp(1.5rem,4svh,3.25rem);line-height:1.12;color:#7d401c}
@@ -100,7 +100,6 @@ progress::-moz-progress-bar{background:#a15f1d}
 sup{font-size:.48em;line-height:0}
 .time{position:absolute;top:64%;width:92%}
 .time p,.end p{text-wrap:balance}
-.end p span{display:block}
 .time h3{font-weight:400;font-size:min(9vw,5.6svh);line-height:1.15;margin:1.6svh 0 .5svh}
 time{display:block;font-size:min(8vw,8svh);line-height:1.1}
 
@@ -113,11 +112,12 @@ time{display:block;font-size:min(8vw,8svh);line-height:1.1}
 .pin svg{display:block}
 .maps{display:inline-flex;align-items:center;justify-content:center;background:linear-gradient(#a02047,#7d112f);color:#fff4d5;border:1px solid #8b1934;box-shadow:inset 0 0 0 3px #871536,inset 0 0 0 4px #e4b979,0 5px 15px #67291333;font-size:clamp(1.6rem,4svh,2.5rem);padding:.4em 1.15em;border-radius:50px;text-decoration:none;transition:transform .3s}
 .maps:hover{transform:translateY(-3px)}
+.end{padding-top:6.25dvh}
 .end h2{margin:2svh 0}
 .counter{display:flex;justify-content:center;gap:2.4vw;margin:.5svh 0 2svh}
 .counter b{display:block;font-size:min(6.8vw,9.5svh);font-weight:400;line-height:1.05;color:var(--wine);font-variant-numeric:tabular-nums;min-width:1.1em}
-.end p{font-size:min(4vw,3.7svh)}
-.replay{margin-top:1.4svh;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:5px;padding:8px;font-size:clamp(1.45rem,3.6svh,2.75rem)}
+.end p{font-size:min(4.05vw,6.49svh);font-weight:700;margin-top:3.4svh;translate:-1.4vw}
+.replay{margin-top:14.2svh;translate:-3.42vw;font-weight:700;line-height:1;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:5px;padding:5px 8px;font-size:clamp(1.45rem,5.16svh,3.75rem)}
 
 @media(max-aspect-ratio:1/1){
   :root{--art:url(floral-portrait.jpg)}
@@ -139,17 +139,18 @@ time{display:block;font-size:min(8vw,8svh);line-height:1.1}
   time{font-size:min(12vw,8svh)}
   .counter{font-size:min(6.5vw,4svh);gap:3.2vw}
   .counter b{font-size:min(12vw,8svh)}
-  .end p{font-size:min(6.5vw,3.9svh);max-width:96%}
+  .end{padding-top:0}
+  .end p{font-size:min(11vw,6.5svh);max-width:96%;translate:none}
+  .replay{font-size:min(8.8vw,5.16svh);margin-top:6svh;translate:none}
 }
 @media(max-height:550px) and (orientation:landscape){
   .letter .rings,.end .rings{display:none}
-  .open span,.label,.cue,.replay{font-size:1.45rem}
+  .open span,.label,.cue{font-size:1.45rem}
   .open img{width:28svh}
   .maps{font-size:1.4rem;padding:.35em 1.2em}
   .welcome{top:8%;width:60%}
-  .welcome p,.end p,.mapScene p{font-size:min(4vw,5.5svh)}
+  .welcome p,.mapScene p{font-size:min(4vw,5.5svh)}
   .welcome h2{font-size:8svh}
-  .end{padding:0}
   .pair{width:46svh;bottom:max(13%,3.3rem)}
   .cue{margin-top:1svh}
   .names h2{font-size:8.5svh}
