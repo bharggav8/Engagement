@@ -1,6 +1,8 @@
 @font-face{font-family:"Imperial Script";src:url(imperial-script.ttf) format("truetype");font-display:swap}
 @font-face{font-family:Aphrodite;src:local("Aphrodite"),local("Aphrodite Pro"),local("AphroditePro"),local("Aphrodite Text");font-display:swap;size-adjust:80%}
 @font-face{font-family:Tangerine;src:url(tangerine-bold.ttf) format("truetype");font-weight:700;font-display:swap}
+@font-face{font-family:"Catchy Mager";src:local("Catchy Mager"),local("Catchy Mager Regular"),local("CatchyMager-Regular");font-display:swap}
+@font-face{font-family:"Cormorant Garamond";src:url(serif.ttf) format("truetype");font-weight:600;font-display:swap}
 *{box-sizing:border-box}
 :root{
   --wine:#841438;--gold:#a36519;--paper:#fff3d9;--art:url(floral-lake.jpg);
@@ -92,19 +94,21 @@ progress::-moz-progress-bar{background:#a15f1d}
 .dateScene,.mapScene{position:sticky;top:0}
 .dateScene{height:auto;min-height:100dvh;padding:2svh 4vw}
 .dateScene h2{font-size:min(10vw,7.5svh);text-wrap:balance}
-.date-subtitle{color:#7d401c;font-size:min(8.5vw,5.4svh)}
-.thread{position:relative;display:flex;align-items:center;justify-content:center;gap:.42em;font-size:min(12vw,13svh);line-height:1.15;white-space:nowrap;margin:11svh 0 7svh}
+.date-subtitle,.time,.family{font-family:"Catchy Mager","Cormorant Garamond",serif}
+.date-subtitle{margin-top:3.5svh;color:#7d401c;font-size:min(7vw,4.3svh)}
+.thread{position:relative;display:flex;align-items:center;justify-content:center;gap:.42em;font-size:min(12vw,13svh);line-height:1.15;white-space:nowrap;margin:8.5svh 0 7svh}
 .thread i{position:relative;width:.17em;height:.17em;flex:none}
 .thread i:before{content:"";position:absolute;inset:0;transform:rotate(45deg);background:#ad7425;box-shadow:0 0 0 4px #fffbee,0 0 0 5px #dab47d88;z-index:1}
-.thread i:after{content:"";position:absolute;left:50%;width:2px;height:calc(8svh + .5em);bottom:50%;background:linear-gradient(transparent,#aa6218);transform:translateX(-50%) scaleY(var(--draw,0));transform-origin:top}
+.thread i:after{content:"";position:absolute;left:50%;width:2px;height:calc(6svh + .5em);bottom:50%;background:linear-gradient(transparent,#aa6218);transform:translateX(-50%) scaleY(var(--draw,0));transform-origin:top}
 .thread i:last-of-type:after{bottom:auto;top:50%;height:calc(4svh + .5em);background:linear-gradient(#aa6218,transparent)}
 .moment,.time,.family{opacity:0}
 sup{font-size:.48em;line-height:0}
-time{display:block;margin-top:.6svh;font-size:min(8vw,8svh);line-height:1.1}
-.family{width:100%;max-width:29em;font-size:clamp(1.25rem,min(6.6vw,3.7svh),2.75rem);text-wrap:balance}
+.time{white-space:nowrap;font-variant-numeric:lining-nums;font-size:min(7.5vw,5svh);line-height:1.15}
+.family{width:100%;max-width:34em;font-size:clamp(1rem,min(4.9vw,2.9svh),2rem);text-wrap:balance}
 .family:before{content:"";display:block;width:min(46vw,12em);height:1px;margin:3svh auto;background:linear-gradient(90deg,transparent,var(--gold),transparent)}
-.family p{font-size:inherit;line-height:1.22}
-.family .family-intro{margin:0;color:var(--wine);font-size:1.25em}
+.family p{font-size:inherit;line-height:1.38}
+.family p span{display:inline-block}
+.family .family-intro{margin:0;color:var(--wine);font-size:min(5.4vw,1.25em)}
 
 /* Map and countdown */
 .venue{height:calc(100dvh + 90svh);background:linear-gradient(#fff5e6,#fbe2d9,#fff3d9)}
@@ -143,7 +147,6 @@ time{display:block;margin-top:.6svh;font-size:min(8vw,8svh);line-height:1.1}
   .welcome p,.mapScene p{font-size:min(6.9vw,3.9svh)}
   .pair{width:min(43dvh,80vw);bottom:16%}
   .cue{margin-top:4svh}
-  time{font-size:min(12vw,8svh)}
 }
 @media(max-height:550px) and (orientation:landscape){
   .letter .rings,.end .rings{display:none}
@@ -156,8 +159,9 @@ time{display:block;margin-top:.6svh;font-size:min(8vw,8svh);line-height:1.1}
   .pair{width:46svh;bottom:max(13%,3.3rem)}
   .cue{margin-top:1svh}
   .names h2{font-size:8.5svh}
-  .thread{margin:9svh 0 5svh}
-  .family{max-width:none;font-size:max(1.125rem,4.5svh)}
+  .thread{margin:7svh 0 5svh}
+  .date-subtitle,.time{font-size:max(1.125rem,4.8svh)}
+  .family{max-width:none;font-size:max(1rem,3.9svh)}
   .family:before{margin:2svh auto}
   .counter{font-size:max(1.2rem,4.4svh);width:min(65vw,90svh)}
   .frame{height:39svh;margin:2svh 0}
